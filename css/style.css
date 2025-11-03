@@ -1,0 +1,70 @@
+/* Modern resume styles */
+:root{
+    --bg:#f6f7fb;
+    --card:#ffffff;
+    --muted:#6b7280;
+    --accent:#0ea5a4;
+    --radius:12px;
+    --container:1000px;
+    --max-width:1100px;
+}
+*{box-sizing:border-box}
+body{
+    font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    background:var(--bg);
+    color:#111827;
+    line-height:1.5;
+    margin:0;
+    padding:32px 16px;
+}
+.container{
+    max-width:var(--container);
+    margin:0 auto;
+}
+.site-header .header-inner{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    padding:18px 12px;
+}
+.profile{
+    display:flex;
+    gap:18px;
+    align-items:center;
+}
+.profile-img{
+    width:140px;
+    height:140px;
+    object-fit:cover;
+    border-radius:14px;
+    box-shadow:0 6px 18px rgba(2,6,23,0.08);
+    border:4px solid #fff;
+}
+.profile-info h1{margin:0;font-size:28px}
+.role{color:var(--muted);margin-top:6px}
+.nav-links{margin-top:12px}
+.nav-links a{margin-right:10px;text-decoration:none;color:var(--muted);padding:6px 10px;border-radius:8px}
+.nav-links a.active{background:#e6fffa;color:#044b47}
+
+.card{
+    background:var(--card);
+    border-radius:var(--radius);
+    padding:18px;
+    margin:18px 0;
+    box-shadow:0 6px 24px rgba(2,6,23,0.06);
+}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.skill{display:flex;flex-direction:column;gap:6px}
+.skill-name{font-weight:600}
+.skill-bar{background:#eef2f7;border-radius:999px;height:12px;overflow:hidden}
+.skill-bar span{display:block;height:100%;background:linear-gradient(90deg,var(--accent),#60a5fa);width:var(--value);}
+
+footer.site-footer{margin-top:24px;text-align:center;color:var(--muted)}
+
+@media (max-width:720px){
+    .two-col{grid-template-columns:1fr}
+    .profile-img{width:100px;height:100px}
+    body{padding:18px 12px}
+}

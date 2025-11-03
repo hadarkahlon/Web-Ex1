@@ -3,94 +3,113 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Resume</title>
+    <title>Hadar Kahlon — Resume</title>
+    <meta name="description" content="Resume of Hadar Kahlon — Industrial Engineering & Management student. Skills, experience and contact information.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div> <!--block 1- name,image and summary-->
-        <h1>Hadar Kahlon</h1>
-        <img src="/images/hadarkahlon.jpeg" alt="hadar's profile image" width="200" height="250">
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="profile">
+                <img class="profile-img" src="images/hadarkahlon.jpeg" alt="Hadar Kahlon — profile photo">
+                <div class="profile-info">
+                    <h1>Hadar Kahlon</h1>
+                    <p class="role">B.Sc. Candidate — Industrial Engineering & Management</p>
+                    <nav class="nav-links" aria-label="Main navigation">
+                        <a href="index.html" class="active">Resume</a>
+                        <a href="hobbies.html">Hobbies</a>
+                        <a href="contact.html">Contact</a>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
 
-        <h2>Summary</h2>
-        <p>
-            Highly motivated and dedicated Industrial Engineering and Management student.
-            <br>
-            Experienced in both technical and educational roles, demonstrating excellent problem-solving skills, adaptability, and a high work ethic.
-            <br>
-            A quick learner with strong multitasking abilities, excelling in high-pressure environments.
-        </p>
-    </div>
-    <hr>
-
-    <div> <!--block 2- education-->
-        <h2>Education</h2>
-        <ul>
-            <li>Gifted students program - high school (2011-2017)</li>
-            <li>Pre-academic preparatory program - Ben-Gurion University (2021-2022)</li>
-            <li>B.Sc. in Industrial Engineering and Management - Ben-Gurion University (2022-2026)</li>
-        </ul>
-    </div>
-    <hr>
-
-    <div> <!--block 3- work experience-->
-        <h2>Work Experience</h2>
-        <ul>
-            <b><li>Ministry of Education</li></b>
+    <main class="container">
+        <section id="summary" class="card">
+            <h2>Summary</h2>
             <p>
-                September 2021 - June 2021
-                <br>
-                <ul>
-                    <li>Tutor for study groups and substitute teacher at "Yitzhak Rabin" Elementary School, Ashdod.</li>
-                </ul>
+                Highly motivated and dedicated Industrial Engineering and Management student with experience in technical and educational roles.
+                Strong problem-solving skills, adaptability, and a committed work ethic. Quick learner who thrives in collaborative and high-pressure environments.
             </p>
+        </section>
 
-            <b><li>Fire and Rescue Authority</li></b>
-            <p>
-                July 2019 - July 2020
-                <br>
-                <br>
-                <b>Responsibilities:</b>
-                <br>
+        <section id="education" class="card two-col">
+            <h2>Education</h2>
+            <ul>
+                <li><strong>Gifted students program</strong> — High School (2011–2017)</li>
+                <li><strong>Pre-academic preparatory program</strong> — Ben-Gurion University (2021–2022)</li>
+                <li><strong>B.Sc. Industrial Engineering & Management</strong> — Ben-Gurion University (2022–2026)</li>
+            </ul>
+        </section>
+
+        <section id="experience" class="card">
+            <h2>Work Experience</h2>
+
+            <article class="job">
+                <h3>Ministry of Education</h3>
+                <p class="job-meta"><time datetime="2021-09">Sep 2021</time> — <time datetime="2021-06">Jun 2021</time></p>
+                <p>Tutor for study groups and substitute teacher at "Yitzhak Rabin" Elementary School, Ashdod.</p>
+            </article>
+
+            <article class="job">
+                <h3>Fire and Rescue Authority</h3>
+                <p class="job-meta"><time datetime="2019-07">Jul 2019</time> — <time datetime="2020-07">Jul 2020</time></p>
+                <p><strong>Responsibilities</strong></p>
                 <ul>
-                    <li>Providing IT support for all organization employees.</li>
-                    <li>Working with the SYSAID ticketing system.</li>
-                    <li>Managing and creating user accounts in Active Directory (AD).</li>
-                    <li>Troubleshooting Microsoft Office issues.</li>
-                    <li>Supporting end-user devices and workstations, including image deployment.</li>
-                    <li>Collaborating with technical teams: system administrators, network, and cybersecurity teams.</li>
+                    <li>Provided IT support for organization employees and managed support tickets (SYSAID).</li>
+                    <li>Created and managed user accounts in Active Directory.</li>
+                    <li>Troubleshot Microsoft Office and supported end-user devices (imaging & deployment).</li>
+                    <li>Collaborated with system administrators, network and cybersecurity teams.</li>
                 </ul>
-            </p>
-        </ul>
-    </div>
-    <hr>
+            </article>
+        </section>
 
-    <div> <!--block 4- skills-->
-        <h2>Skills</h2>
-        <ul>
-            <li>Microsoft Office Suite: ⭐️⭐️⭐️⭐️⭐️ </li>
-            <li>Customer service: ⭐️⭐️⭐️⭐️⭐️ </li>
-            <li>Java: ⭐️⭐️⭐️⭐️</li>
-            <li>C#: ⭐️⭐️⭐️ </li>
-        </ul>
-    </div>
-    <hr>
+        <section id="skills" class="card">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill">
+                    <div class="skill-name">Microsoft Office</div>
+                    <div class="skill-bar"><span style="--value:100%"></span></div>
+                </div>
+                <div class="skill">
+                    <div class="skill-name">Customer Service</div>
+                    <div class="skill-bar"><span style="--value:100%"></span></div>
+                </div>
+                <div class="skill">
+                    <div class="skill-name">Java</div>
+                    <div class="skill-bar"><span style="--value:80%"></span></div>
+                </div>
+                <div class="skill">
+                    <div class="skill-name">C#</div>
+                    <div class="skill-bar"><span style="--value:60%"></span></div>
+                </div>
+            </div>
+        </section>
 
-    <div> <!--block 5- awards-->
-        <h2>Awards and Certifications</h2>
-        <ul>
-            <li>Dean's List honoree - Industrial Engineering and Management (August 2022)</li>
-        </ul>
-    </div>
-    <hr>
+        <section id="awards" class="card">
+            <h2>Awards & Certifications</h2>
+            <ul>
+                <li>Dean's List — Industrial Engineering & Management (Aug 2022)</li>
+            </ul>
+        </section>
 
-    <h2>Other</h2>
-    <ul>
-        <li><a href="hobbies.html">My Hobbies</a></li>
-        <li><a href="contact.html">Contact Me</a></li>
-    </ul>
+        <section id="more" class="card two-col">
+            <h2>More</h2>
+            <ul>
+                <li><a href="hobbies.html">Hobbies & Interests</a></li>
+                <li><a href="contact.html">Contact Information</a></li>
+            </ul>
+        </section>
+    </main>
 
-    <footer>
-        <p>© Hadar Kahlon. All rights reserved.</p>
+    <footer class="site-footer">
+        <div class="container">
+            <p>© Hadar Kahlon — All rights reserved.</p>
+        </div>
     </footer>
-    
 </body>
 </html>
